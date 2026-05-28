@@ -1,0 +1,6 @@
+{
+  "name": "GreenChain AI Analyst",
+  "description": "Sistem analisis kecerdasan buatan untuk mengoptimalkan ekonomi sirkular limbah organik, pencocokan pemasok dengan pengolah paling tepat, dan penghitungan otomatis dampak dekarbonisasi bagi UMKM dan pelaku industri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
